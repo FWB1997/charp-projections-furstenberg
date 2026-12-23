@@ -83,7 +83,7 @@ charp-projections-furstenberg/
 
 ### 1. Deterministic Finite-Ring Dual-Litmus Controls (`C1`-`C8`)
 
-Requires Python 3.10+ (standard library only, exact arithmetic in $R_m$ plus exact IEEE 754 2D DFT):
+Requires Python 3.10+ and NumPy (`pip install numpy`; exact arithmetic in $R_m$ plus exact IEEE 754 2D DFT):
 
 ```bash
 python scripts/verify_charp_projections.py
