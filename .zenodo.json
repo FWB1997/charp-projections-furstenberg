@@ -1,0 +1,22 @@
+{
+  "title": "Discretized Projections, Obstruction Geometry, and Sub-Half Furstenberg Sets over Positive-Characteristic Local Fields",
+  "description": "AMS-art manuscript, deterministic dual-litmus verification suite, and Lean 4.36.0 formalization (10,981 lines, 51 audited theorems, zero sorry, standard axioms only) studying discretized orthogonal projections, proper closed subring and Mobius-circle obstructions, single-scale and multiscale Bourgain projection theorems, and sub-half (s,t)-Furstenberg sets over positive-characteristic local fields F_q((t)). Companion repository: https://github.com/FWB1997/charp-projections-furstenberg",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "FWB1997",
+      "orcid": "0009-0007-9713-4257"
+    }
+  ],
+  "keywords": [
+    "positive-characteristic local fields",
+    "discretized projections",
+    "Bourgain projection theorem",
+    "Furstenberg sets",
+    "subring obstructions",
+    "Lean 4",
+    "formal verification"
+  ],
+  "notes": "Authorship & AI Transparency Notice: Substantial mathematical conceptualization, proof construction, manuscript drafting, deterministic numerical verification, and Lean 4.36.0 formalization were carried out by Gemini 4 Neon under human research direction, audit protocol enforcement, and release stewardship. Independent machine verification is provided by the Lean 4.36.0 kernel (zero sorry, zero custom axioms, standard foundational axioms only) and automated GitHub Actions CI."
+}
