@@ -388,9 +388,9 @@ def run_c3() -> bool:
     assert len(R3) == 4
 
     # Case (a): d=3, a1=1, b=2, a2=2 over F_2[[t]]/(t^6)
-    M1 = module_span(R6, R3, [0])        # size 4  (s = 1/3)
-    S = module_span(R6, R3, [0, 1])      # size 16 (beta = gamma = 2/3 > 1/2)
-    M2 = module_span(R6, R3, [0, 1])     # size 16
+    M1 = module_span(R6, R3, [0])        # size 4  (s = beta = 1/3)
+    S = module_span(R6, R3, [0, 1])      # size 16 (gamma = 2/3 > 1/2)
+    M2 = module_span(R6, R3, [0, 1])     # size 16 (alpha = 2/3)
     units_S = [c for c in S if R6.is_unit(c)]
     assert len(M1) == 4 and len(S) == 16 and len(M2) == 16 and len(units_S) == 8
 
@@ -414,7 +414,7 @@ def run_c3() -> bool:
     rw_bound_a = q_m ** ((3.0 * s_a + t_a) / 2.0)  # 2^7 = 128
     assert len(E_a) == 64 < round(rw_bound_a) == 128
     print(
-        f"  [Case (a)] d=3, a1=1, b=2 (s={s_a:.4f}, beta=gamma=2/3, t={t_a:.4f}):\n"
+        f"  [Case (a)] d=3, a1=1, b=2 (s={s_a:.4f}, alpha=2/3, beta=1/3, gamma=2/3, t={t_a:.4f}):\n"
         f"             |M2 + c M1| = {min(abc_sizes)}..{max(abc_sizes)} == |M2|=16 for all {len(units_S)} units c in S (zero ABC gain!)\n"
         f"             |pi_c(M2 x M1)| = {max(proj_sizes_all)} < 2^((5/6)*6)=32; "
         f"|E|=|M2 x M1|={len(E_a)} < Ren-Wang 2^((3s+t)/2*6)={int(round(rw_bound_a))} (|L|={len(L_a)}, |E cap l|={min(inc_a)})"
